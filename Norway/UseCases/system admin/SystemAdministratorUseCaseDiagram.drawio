@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="System Administrator Use Case Diagram" id="0">
+    <mxGraphModel dx="1304" dy="711" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" style="text;html=1;align=left;fontSize=16;fontColor=#1F3A5F;" value="&lt;b&gt;System Administrator - Use Case Diagram&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="440" x="195" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=1;arcSize=1;html=1;fillColor=#FBFCFE;strokeColor=#1F3A5F;strokeWidth=3;verticalAlign=top;align=left;spacingLeft=20;spacingTop=6;fontStyle=1;fontSize=14;fontColor=#1F3A5F;" value="System Administration" vertex="1">
+          <mxGeometry height="724" width="935" x="195" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=1;arcSize=4;html=1;fillColor=#FFFFFF;strokeColor=#185FA5;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=4;fontStyle=1;fontSize=12;fontColor=#0C447C;" value="Part 1: User and access management" vertex="1">
+          <mxGeometry height="242" width="722" x="301.5" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;arcSize=4;html=1;fillColor=#FFFFFF;strokeColor=#0F6E56;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=4;fontStyle=1;fontSize=12;fontColor=#085041;" value="Part 2: System monitoring and administration" vertex="1">
+          <mxGeometry height="362" width="722" x="300" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F1FB;strokeColor=#185FA5;fontColor=#0C447C;fontSize=10;" value="&lt;b&gt;UC-01&lt;/b&gt;&lt;br&gt;Manage User Accounts" vertex="1">
+          <mxGeometry height="72" width="270" x="316" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F1FB;strokeColor=#185FA5;fontColor=#0C447C;fontSize=10;" value="&lt;b&gt;UC-02&lt;/b&gt;&lt;br&gt;Manage Roles and&lt;br&gt;Permissions" vertex="1">
+          <mxGeometry height="72" width="270" x="736" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F1FB;strokeColor=#185FA5;fontColor=#0C447C;fontSize=10;" value="&lt;b&gt;UC-03&lt;/b&gt;&lt;br&gt;Assign Roles to Users" vertex="1">
+          <mxGeometry height="72" width="270" x="316" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F1FB;strokeColor=#185FA5;fontColor=#0C447C;fontSize=10;" value="&lt;b&gt;UC-04&lt;/b&gt;&lt;br&gt;Manage User Account&lt;br&gt;Security" vertex="1">
+          <mxGeometry height="72" width="270" x="736" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontColor=#085041;fontSize=10;" value="&lt;b&gt;UC-05&lt;/b&gt;&lt;br&gt;View System Audit Logs" vertex="1">
+          <mxGeometry height="72" width="270" x="316" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontColor=#085041;fontSize=10;" value="&lt;b&gt;UC-06&lt;/b&gt;&lt;br&gt;Manage System Settings" vertex="1">
+          <mxGeometry height="72" width="270" x="736" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontColor=#085041;fontSize=10;" value="&lt;b&gt;UC-07&lt;/b&gt;&lt;br&gt;Manage External System&lt;br&gt;Integrations" vertex="1">
+          <mxGeometry height="72" width="270" x="316" y="628" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontColor=#085041;fontSize=10;" value="&lt;b&gt;UC-08&lt;/b&gt;&lt;br&gt;Manage System Backups&lt;br&gt;and Restoration" vertex="1">
+          <mxGeometry height="72" width="270" x="736" y="628" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontColor=#085041;fontSize=10;" value="&lt;b&gt;UC-09&lt;/b&gt;&lt;br&gt;Monitor System Status" vertex="1">
+          <mxGeometry height="72" width="270" x="316" y="748" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="shape=umlActor;html=1;strokeColor=#1F3A5F;fontColor=#1F3A5F;fontStyle=1;fontSize=11;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;spacingLeft=6;" value="System Administrator" vertex="1">
+          <mxGeometry height="75" width="36" x="643" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#1F3A5F;fontColor=#1F3A5F;fontStyle=1;fontSize=11;" value="External&lt;br&gt;Services&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="36" x="52" y="631" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="105" as="sourcePoint" />
+            <mxPoint x="661" y="784" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c31" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="262" as="sourcePoint" />
+            <mxPoint x="586" y="262" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c32" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="382" as="sourcePoint" />
+            <mxPoint x="586" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c33" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="544" as="sourcePoint" />
+            <mxPoint x="586" y="544" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c34" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="664" as="sourcePoint" />
+            <mxPoint x="586" y="664" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c35" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="784" as="sourcePoint" />
+            <mxPoint x="586" y="784" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c36" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="262" as="sourcePoint" />
+            <mxPoint x="736" y="262" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c37" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="382" as="sourcePoint" />
+            <mxPoint x="736" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c38" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="544" as="sourcePoint" />
+            <mxPoint x="736" y="544" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c39" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="661" y="664" as="sourcePoint" />
+            <mxPoint x="736" y="664" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c40" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#1F3A5F;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="88" y="664" as="sourcePoint" />
+            <mxPoint x="316" y="664" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
